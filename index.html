@@ -1,158 +1,109 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Александр & София | Wedding</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Максим & Виктория</title>
 
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Inter:wght@300;400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Inter:wght@300;400&display=swap" rel="stylesheet">
 
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
 
-    body {
-      min-height: 100vh;
-      font-family: 'Inter', sans-serif;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      background: #000;
-      color: #fff;
-      padding: 20px;
-    }
+body{
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background:#000;
+  color:#fff;
+  font-family:'Inter',sans-serif;
+}
 
-    .card {
-      max-width: 600px;
-      width: 100%;
-      padding: 60px 30px;
-      text-align: center;
-      border: 1px solid rgba(212, 175, 55, 0.3);
-      position: relative;
-      background: rgba(0,0,0,0.85);
-    }
+.card{
+  max-width:600px;
+  width:100%;
+  padding:60px 30px;
+  text-align:center;
+  border:1px solid rgba(212,175,55,0.3);
+  position:relative;
+}
 
-    /* золотая рамка */
-    .card::before {
-      content: '';
-      position: absolute;
-      inset: 10px;
-      border: 1px solid rgba(212, 175, 55, 0.2);
-    }
+.card::before{
+  content:'';
+  position:absolute;
+  inset:10px;
+  border:1px solid rgba(212,175,55,0.2);
+}
 
-    .label {
-      font-size: 12px;
-      letter-spacing: 4px;
-      text-transform: uppercase;
-      color: #d4af37;
-      margin-bottom: 30px;
-    }
+.label{
+  color:#d4af37;
+  letter-spacing:4px;
+  font-size:12px;
+  margin-bottom:25px;
+}
 
-    .names {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 48px;
-      font-weight: 600;
-      line-height: 1.2;
-      margin-bottom: 10px;
-    }
+.names{
+  font-family:'Cormorant Garamond',serif;
+  font-size:48px;
+}
 
-    .and {
-      display: block;
-      font-size: 28px;
-      color: #d4af37;
-      margin: 5px 0;
-    }
+.and{
+  display:block;
+  color:#d4af37;
+  margin:5px 0;
+}
 
-    .date {
-      margin: 30px 0;
-      font-size: 20px;
-      letter-spacing: 2px;
-      color: #d4af37;
-    }
+.date{
+  margin:25px 0;
+  color:#d4af37;
+  letter-spacing:2px;
+}
 
-    .divider {
-      width: 60px;
-      height: 1px;
-      background: #d4af37;
-      margin: 30px auto;
-    }
+.divider{
+  width:60px;
+  height:1px;
+  background:#d4af37;
+  margin:25px auto;
+}
 
-    .location {
-      font-size: 18px;
-      margin-bottom: 10px;
-    }
+.btn{
+  margin-top:25px;
+  display:inline-block;
+  border:1px solid #d4af37;
+  color:#d4af37;
+  padding:12px 25px;
+  text-decoration:none;
+}
 
-    .address {
-      font-size: 14px;
-      color: #aaa;
-      margin-bottom: 10px;
-    }
-
-    .time {
-      font-size: 14px;
-      letter-spacing: 2px;
-      color: #d4af37;
-    }
-
-    .rsvp {
-      margin-top: 40px;
-      font-size: 12px;
-      letter-spacing: 3px;
-      text-transform: uppercase;
-      color: #aaa;
-    }
-
-    .btn {
-      display: inline-block;
-      margin-top: 20px;
-      padding: 14px 30px;
-      border: 1px solid #d4af37;
-      color: #d4af37;
-      text-decoration: none;
-      font-size: 13px;
-      letter-spacing: 2px;
-      transition: 0.3s;
-    }
-
-    .btn:hover {
-      background: #d4af37;
-      color: #000;
-    }
-
-    @media (max-width: 480px) {
-      .names { font-size: 36px; }
-    }
-  </style>
+.btn:hover{
+  background:#d4af37;
+  color:#000;
+}
+</style>
 </head>
 
 <body>
 
-  <div class="card">
+<div class="card">
+  <div class="label">Wedding Invitation</div>
 
-    <div class="label">Wedding Invitation</div>
-
-    <h1 class="names">
-      Александр
-      <span class="and">&</span>
-      София
-    </h1>
-
-    <div class="date">12 СЕНТЯБРЯ 2026</div>
-
-    <div class="divider"></div>
-
-    <div class="location">Ресторан «Royal Hall»</div>
-    <div class="address">г. Алматы, ул. Абая 25</div>
-    <div class="time">НАЧАЛО В 18:00</div>
-
-    <div class="rsvp">ПОДТВЕРДИТЕ ПРИСУТСТВИЕ</div>
-
-    <a href="tel:+77771234567" class="btn">ПОЗВОНИТЬ</a>
-
+  <div class="names">
+    Максим
+    <span class="and">&</span>
+    Виктория
   </div>
+
+  <div class="date">20 ИЮЛЯ 2026</div>
+
+  <div class="divider"></div>
+
+  <div>Royal Palace</div>
+  <div style="color:#aaa;">г. Алматы</div>
+  <div style="color:#d4af37;">18:00</div>
+
+  <a href="tel:+77001234567" class="btn">Связаться</a>
+</div>
 
 </body>
 </html>
